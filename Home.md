@@ -1,7 +1,16 @@
 ## 入門gitの内容まとめ
 
 [1章 基本的な用語](https://github.com/katomasahiro10/Git_cheat_sheet/wiki/1%E7%AB%A0)  
-    - リポジトリ、コミット、上流リポジトリ、フェッチ、マージ、タグ、ブランチ
+    - リポジトリ、コミット、上流リポジトリ、フェッチ、マージ、タグ、ブランチ  
 [2章 Gitの設定](https://github.com/katomasahiro10/Git_cheat_sheet/wiki/2%E7%AB%A0-Git%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%80%81%E8%A8%AD%E5%AE%9A%E3%80%81%E3%83%98%E3%83%AB%E3%83%97)  
 [3章 基本的なコマンド](https://github.com/katomasahiro10/Git_cheat_sheet/wiki/3%E7%AB%A0-%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E6%93%8D%E4%BD%9C)  
-[4章 ファイルの追加、コミット](https://github.com/katomasahiro10/Git_cheat_sheet/wiki/4%E7%AB%A0-%E8%BF%BD%E5%8A%A0%E3%81%A8%E3%82%B3%E3%83%9F%E3%83%83%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E8%A9%B3%E3%81%97%E3%81%8F)
+[4章 ファイルの追加、コミット](https://github.com/katomasahiro10/Git_cheat_sheet/wiki/4%E7%AB%A0-%E8%BF%BD%E5%8A%A0%E3%81%A8%E3%82%B3%E3%83%9F%E3%83%83%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E8%A9%B3%E3%81%97%E3%81%8F)  
+    - 変更をインデックスにステージしたり、削除したりする  
+    - コミットについて  
+    - 変化を調べる  
+        - 現在の状態を見る  
+        - 差分を調べる  
+    - ファイルを管理する  
+        - ファイル名を変更する  
+        - ファイルを削除する  
+        - 特定のファイルを無視する  
